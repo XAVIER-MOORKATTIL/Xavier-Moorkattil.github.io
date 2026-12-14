@@ -4,9 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xavier Moorkattil | Software Developer &amp; GitHub Portfolio</title>
-  <meta name="description" content="Official developer portfolio of Xavier Moorkattil. Creator of Project SOVEREIGN-CHRONOS (Bharat IST G.S.R. 761(E) &amp; NavIC telemetry) and 120+ open-source repositories on GitHub." />
+  <meta name="description" content="Official developer portfolio of Xavier Moorkattil. Creator of Project SOVEREIGN-CHRONOS, bharat-ist-audit on npm (Bharat IST G.S.R. 761(E) &amp; NavIC telemetry), and 120+ open-source repositories on GitHub." />
   <link rel="canonical" href="https://xavier-moorkattil.github.io/" />
   <link rel="me" href="https://github.com/XAVIER-MOORKATTIL" />
+  <link rel="me" href="https://www.npmjs.com/~xavier-moorkattil" />
+  <link rel="me" href="https://orcid.org/0000-0002-6525-1631" />
 
   <script type="application/ld+json">
   {
@@ -16,7 +18,10 @@
         "@type": "Person",
         "@id": "https://xavier-moorkattil.github.io/#xavier-moorkattil",
         "name": "Xavier Moorkattil",
-        "alternateName": "XAVIER-MOORKATTIL",
+        "alternateName": [
+          "XAVIER-MOORKATTIL",
+          "xavier-moorkattil"
+        ],
         "url": "https://xavier-moorkattil.github.io/",
         "jobTitle": "Software Developer",
         "knowsAbout": [
@@ -28,6 +33,9 @@
         ],
         "sameAs": [
           "https://github.com/XAVIER-MOORKATTIL",
+          "https://www.npmjs.com/~xavier-moorkattil",
+          "https://www.npmjs.com/package/bharat-ist-audit",
+          "https://orcid.org/0000-0002-6525-1631",
           "https://sovereign-chronos.vercel.app/",
           "https://sovereign-chronos.vercel.app/about"
         ]
@@ -44,6 +52,24 @@
           "@id": "https://xavier-moorkattil.github.io/#xavier-moorkattil"
         },
         "description": "Indian Standard Time (UTC+NPLI) traceability, NavIC L1/L5/S-band group-delay modeling, and Legal Metrology (Indian Standard Time) Rules, 2026 (G.S.R. 761(E)) compliance audit platform."
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://www.npmjs.com/package/bharat-ist-audit#software",
+        "name": "bharat-ist-audit",
+        "version": "1.0.0",
+        "programmingLanguage": "JavaScript",
+        "runtimePlatform": "Node.js",
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://www.npmjs.com/package/bharat-ist-audit",
+        "codeRepository": "https://github.com/XAVIER-MOORKATTIL/sovereign-chronos",
+        "isPartOf": {
+          "@id": "https://sovereign-chronos.vercel.app/#software"
+        },
+        "author": {
+          "@id": "https://xavier-moorkattil.github.io/#xavier-moorkattil"
+        },
+        "description": "Zero-dependency CLI and Node.js SDK for auditing Legal Metrology (Indian Standard Time) Rules, 2026 (G.S.R. 761(E)) timestamp formats and UTC(NPLI) traceability."
       }
     ]
   }
@@ -74,7 +100,7 @@
       border: 1px solid #d0d7de;
       border-radius: 8px;
       padding: 18px 20px;
-      margin: 24px 0;
+      margin: 18px 0;
       background-color: #f6f8fa;
     }
     .card-title {
@@ -86,6 +112,17 @@
       margin: 0 0 12px 0;
       color: #424a53;
       font-size: 0.95rem;
+    }
+    .cli-box {
+      display: block;
+      background-color: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86rem;
+      color: #1f2328;
     }
     .links {
       display: flex;
@@ -101,18 +138,32 @@
     .links a:hover {
       text-decoration: underline;
     }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
     .btn {
       display: inline-block;
-      margin-top: 12px;
       padding: 10px 18px;
       background-color: #24292f;
       color: #ffffff;
       text-decoration: none;
       border-radius: 6px;
       font-weight: 600;
+      font-size: 0.94rem;
     }
     .btn:hover {
       background-color: #32383f;
+    }
+    .btn-secondary {
+      background-color: #f6f8fa;
+      color: #24292f;
+      border: 1px solid #d0d7de;
+    }
+    .btn-secondary:hover {
+      background-color: #eaeef2;
     }
   </style>
 </head>
@@ -126,11 +177,12 @@
       distributed timing systems, algorithms, and system design, with over 120 public repositories hosted on GitHub.
     </p>
 
-    <h2>Featured Project</h2>
+    <h2>Featured Projects &amp; Packages</h2>
+
     <section class="card" aria-labelledby="sovereign-chronos-title">
       <h3 class="card-title" id="sovereign-chronos-title">Project SOVEREIGN-CHRONOS</h3>
       <p>
-        Created by Xavier Moorkattil — an Indian Standard Time (<code>UTC(NPLI)</code>) traceability,
+        Created by Xavier Moorkattil &mdash; an Indian Standard Time (<code>UTC(NPLI)</code>) traceability,
         ISRO NavIC L1/L5/S-band group-delay modeling, and Legal Metrology (Indian Standard Time) Rules, 2026
         (<code>G.S.R. 761(E)</code>) compliance audit reference platform.
       </p>
@@ -140,13 +192,34 @@
       </div>
     </section>
 
+    <section class="card" aria-labelledby="bharat-ist-audit-title">
+      <h3 class="card-title" id="bharat-ist-audit-title">bharat-ist-audit (npm CLI &amp; Node.js SDK)</h3>
+      <p>
+        Zero-dependency Node.js package and command-line auditor for validating <code>G.S.R. 761(E)</code>
+        timestamp formats and generating SHA-256 <code>UTC(NPLI)</code> compliance receipts.
+      </p>
+      <code class="cli-box">npx bharat-ist-audit now</code>
+      <div class="links">
+        <a href="https://www.npmjs.com/package/bharat-ist-audit">View on npm Registry &rarr;</a>
+        <a href="https://github.com/XAVIER-MOORKATTIL/sovereign-chronos">Source Repository &rarr;</a>
+      </div>
+    </section>
+
     <p>
-      View my complete source code, commit activity, and pinned repositories on GitHub:
+      View my complete source code, published packages, and research records:
     </p>
 
-    <a class="btn" href="https://github.com/XAVIER-MOORKATTIL" rel="me">
-      Visit GitHub (@XAVIER-MOORKATTIL)
-    </a>
+    <div class="btn-row">
+      <a class="btn" href="https://github.com/XAVIER-MOORKATTIL" rel="me">
+        GitHub (@XAVIER-MOORKATTIL)
+      </a>
+      <a class="btn btn-secondary" href="https://www.npmjs.com/~xavier-moorkattil" rel="me">
+        npm (~xavier-moorkattil)
+      </a>
+      <a class="btn btn-secondary" href="https://orcid.org/0000-0002-6525-1631" rel="me">
+        ORCID (0000-0002-6525-1631)
+      </a>
+    </div>
   </main>
 </body>
 </html>
