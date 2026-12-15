@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xavier Moorkattil | Software Developer &amp; GitHub Portfolio</title>
-  <meta name="description" content="Official developer portfolio of Xavier Moorkattil. Creator of Project SOVEREIGN-CHRONOS, bharat-ist-audit on npm (Bharat IST G.S.R. 761(E) &amp; NavIC telemetry), and 120+ open-source repositories on GitHub." />
+  <meta name="description" content="Official developer portfolio of Xavier Moorkattil. Creator of Project SOVEREIGN-CHRONOS, the 22-endpoint G.S.R. 761(E) IST compliance audit, and bharat-ist-audit v1.1.1 on npm and MeitY OpenForge (.gov.in)." />
   <link rel="canonical" href="https://xavier-moorkattil.github.io/" />
   <link rel="me" href="https://github.com/XAVIER-MOORKATTIL" />
   <link rel="me" href="https://www.npmjs.com/~xavier-moorkattil" />
@@ -23,13 +23,13 @@
           "xavier-moorkattil"
         ],
         "url": "https://xavier-moorkattil.github.io/",
-        "jobTitle": "Software Developer",
+        "jobTitle": "Full-Stack & Systems Engineer",
         "knowsAbout": [
           "Indian Standard Time (IST / UTC+NPLI) Traceability",
           "Legal Metrology (Indian Standard Time) Rules, 2026 (G.S.R. 761(E))",
+          "CSIR-NPL Stratum 1 NTP Synchronization",
           "ISRO NavIC GNSS Telemetry",
-          "Software Defined Networking (SDN)",
-          "Full-Stack Systems Engineering"
+          "Software Defined Networking (SDN)"
         ],
         "sameAs": [
           "https://github.com/XAVIER-MOORKATTIL",
@@ -37,7 +37,8 @@
           "https://www.npmjs.com/package/bharat-ist-audit",
           "https://orcid.org/0000-0002-6525-1631",
           "https://sovereign-chronos.vercel.app/",
-          "https://sovereign-chronos.vercel.app/about"
+          "https://sovereign-chronos.vercel.app/about",
+          "https://openforge.gov.in/projects/bharat-ist-audit"
         ]
       },
       {
@@ -51,25 +52,29 @@
         "author": {
           "@id": "https://xavier-moorkattil.github.io/#xavier-moorkattil"
         },
-        "description": "Indian Standard Time (UTC+NPLI) traceability, NavIC L1/L5/S-band group-delay modeling, and Legal Metrology (Indian Standard Time) Rules, 2026 (G.S.R. 761(E)) compliance audit platform."
+        "description": "Indian Standard Time (UTC+NPLI) traceability, NavIC L1/L5/S-band group-delay modeling, and Legal Metrology (Indian Standard Time) Rules, 2026 (G.S.R. 761(E)) baseline compliance audit platform across 22 Indian enterprise and government endpoints."
       },
       {
         "@type": "SoftwareSourceCode",
         "@id": "https://www.npmjs.com/package/bharat-ist-audit#software",
         "name": "bharat-ist-audit",
-        "version": "1.0.0",
+        "version": "1.1.1",
         "programmingLanguage": "JavaScript",
         "runtimePlatform": "Node.js",
         "license": "https://opensource.org/licenses/MIT",
         "url": "https://www.npmjs.com/package/bharat-ist-audit",
-        "codeRepository": "https://github.com/XAVIER-MOORKATTIL/sovereign-chronos",
+        "mainEntityOfPage": "https://openforge.gov.in/projects/bharat-ist-audit",
+        "codeRepository": [
+          "https://github.com/XAVIER-MOORKATTIL/bharat-ist-audit",
+          "https://openforge.gov.in/plugins/git/bharat-ist-audit/bharat-ist-audit"
+        ],
         "isPartOf": {
           "@id": "https://sovereign-chronos.vercel.app/#software"
         },
         "author": {
           "@id": "https://xavier-moorkattil.github.io/#xavier-moorkattil"
         },
-        "description": "Zero-dependency CLI and Node.js SDK for auditing Legal Metrology (Indian Standard Time) Rules, 2026 (G.S.R. 761(E)) timestamp formats and UTC(NPLI) traceability."
+        "description": "Zero-dependency CLI and Node.js/TypeScript SDK for auditing Legal Metrology (Indian Standard Time) Rules, 2026 (G.S.R. 761(E)) timestamp formats and CSIR-NPL UTC(NPLI) traceability."
       }
     ]
   }
@@ -170,38 +175,45 @@
 <body>
   <main>
     <h1>Xavier Moorkattil</h1>
-    <p class="subtitle">Software Developer &bull; Full-Stack &amp; Open-Source Builder</p>
+    <p class="subtitle">Full-Stack &amp; Systems Engineer &bull; Open-Source Builder</p>
 
     <p>
-      Welcome to my official developer page. I build software projects across web development,
-      distributed timing systems, algorithms, and system design, with over 120 public repositories hosted on GitHub.
+      Welcome to my official developer page. I build software projects across distributed timing systems,
+      regulatory compliance telemetry, algorithms, and full-stack architecture, with over 120 public repositories hosted on GitHub.
     </p>
 
-    <h2>Featured Projects &amp; Packages</h2>
+    <h2>Featured Projects &amp; Official GovTech Distribution</h2>
 
     <section class="card" aria-labelledby="sovereign-chronos-title">
       <h3 class="card-title" id="sovereign-chronos-title">Project SOVEREIGN-CHRONOS</h3>
       <p>
-        Created by Xavier Moorkattil &mdash; an Indian Standard Time (<code>UTC(NPLI)</code>) traceability,
+        Engineered by Xavier Moorkattil &mdash; an Indian Standard Time (<code>UTC(NPLI)</code>) traceability,
         ISRO NavIC L1/L5/S-band group-delay modeling, and Legal Metrology (Indian Standard Time) Rules, 2026
-        (<code>G.S.R. 761(E)</code>) compliance audit reference platform.
+        (<code>G.S.R. 761(E)</code>) compliance platform. Our baseline scan of 22 reachable Indian banking,
+        exchange, telecom, e-commerce, and government endpoints found 0% gazetted timestamp compliance alongside
+        multi-second host drift against CSIR-NPL.
       </p>
       <div class="links">
         <a href="https://sovereign-chronos.vercel.app/">Launch Live Telemetry &rarr;</a>
+        <a href="https://sovereign-chronos.vercel.app/readiness-index">Sector Readiness Index &amp; URL Auditor &rarr;</a>
         <a href="https://sovereign-chronos.vercel.app/about">Author &amp; Technical Specification &rarr;</a>
       </div>
     </section>
 
     <section class="card" aria-labelledby="bharat-ist-audit-title">
-      <h3 class="card-title" id="bharat-ist-audit-title">bharat-ist-audit (npm CLI &amp; Node.js SDK)</h3>
+      <h3 class="card-title" id="bharat-ist-audit-title">bharat-ist-audit (v1.1.1 &mdash; npm CLI, Node.js SDK &amp; MeitY OpenForge)</h3>
       <p>
-        Zero-dependency Node.js package and command-line auditor for validating <code>G.S.R. 761(E)</code>
-        timestamp formats and generating SHA-256 <code>UTC(NPLI)</code> compliance receipts.
+        Zero-dependency CLI and Node.js/TypeScript SDK for validating <code>G.S.R. 761(E)</code> timestamp formats,
+        auditing OS NTP sync against CSIR-NPL Stratum 1 servers (cutting local drift from 5,071 ms to &minus;169 ms),
+        and generating SHA-256 <code>UTC(NPLI)</code> compliance receipts. Listed as an official FOSS distribution on MeitY OpenForge.
       </p>
-      <code class="cli-box">npx bharat-ist-audit now</code>
+      <code class="cli-box">npx bharat-ist-audit system-audit --report</code>
       <div class="links">
-        <a href="https://www.npmjs.com/package/bharat-ist-audit">View on npm Registry &rarr;</a>
-        <a href="https://github.com/XAVIER-MOORKATTIL/sovereign-chronos">Source Repository &rarr;</a>
+        <a href="https://openforge.gov.in/projects/bharat-ist-audit">MeitY OpenForge (.gov.in) Portal &rarr;</a>
+        <a href="https://openforge.gov.in/plugins/git/bharat-ist-audit/bharat-ist-audit">Official .gov.in Git Repo &rarr;</a>
+        <a href="https://openforge.gov.in/wiki/index.php?group_id=5862&amp;pagename=BharatIstAuditGuide">G.S.R. 761(E) &amp; CSIR-NPL Wiki Guide &rarr;</a>
+        <a href="https://www.npmjs.com/package/bharat-ist-audit">npm Registry (v1.1.1) &rarr;</a>
+        <a href="https://github.com/XAVIER-MOORKATTIL/bharat-ist-audit">GitHub Source &rarr;</a>
       </div>
     </section>
 
@@ -212,6 +224,9 @@
     <div class="btn-row">
       <a class="btn" href="https://github.com/XAVIER-MOORKATTIL" rel="me">
         GitHub (@XAVIER-MOORKATTIL)
+      </a>
+      <a class="btn btn-secondary" href="https://openforge.gov.in/projects/bharat-ist-audit">
+        MeitY OpenForge (.gov.in)
       </a>
       <a class="btn btn-secondary" href="https://www.npmjs.com/~xavier-moorkattil" rel="me">
         npm (~xavier-moorkattil)
